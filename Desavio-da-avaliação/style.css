@@ -1,0 +1,23 @@
+
+    form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center; 
+    font-size: 1vw;
+    background-color: silver;
+
+    
+}
+
+h1 {
+    color: black;
+    text-align: center;
+    font-size: 2vw;
+}
+
+button{
+    border-radius: 30%;
+    color: black;
+    background-color: palevioletred;
+}
